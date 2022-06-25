@@ -1,1 +1,1 @@
-![screenshot of the landing page](doc/landing.png)
+![screenshot of the landing page](doc/Events.png)
